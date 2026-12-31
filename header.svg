@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Sara Adler, Full-Stack Engineer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1026"><animate attributeName="stop-color" values="#0b1026;#1b1247;#0b1026" dur="12s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#2a1a6b"><animate attributeName="stop-color" values="#2a1a6b;#0f3a5f;#2a1a6b" dur="12s" repeatCount="indefinite"/></stop>
+</linearGradient>
+<linearGradient id="ac" gradientUnits="userSpaceOnUse" x1="290" y1="0" x2="610" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+</defs>
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+.name{font-size:52px;font-weight:700;fill:#fff;animation:rise 1.2s ease-out both}
+.role{font-size:22px;fill:#7dd3fc;opacity:0;animation:cycle 12s infinite}
+.r2{animation-delay:4s}.r3{animation-delay:8s}
+.line{stroke:url(#ac);stroke-width:4;stroke-linecap:round;stroke-dasharray:320;animation:draw 2s ease-out both}
+.dot{fill:#7c6cf6;opacity:.45;animation:float 6s ease-in-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes draw{from{stroke-dashoffset:320}to{stroke-dashoffset:0}}
+@keyframes cycle{0%{opacity:0;transform:translateY(10px)}5%,28%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-10px)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-16px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.r1{opacity:1}}
+</style>
+<rect width="900" height="240" rx="18" fill="url(#bg)"/>
+<circle class="dot" cx="90" cy="70" r="14"/><circle class="dot" cx="160" cy="180" r="7" style="animation-delay:1s"/>
+<circle class="dot" cx="790" cy="60" r="9" style="animation-delay:2s"/><circle class="dot" cx="820" cy="170" r="18" style="animation-delay:3s"/>
+<text class="name" x="450" y="100">Sara Adler</text>
+<line class="line" x1="290" y1="128" x2="610" y2="128"/>
+<text class="role r1" x="450" y="178">Full-Stack Engineer · React, Next.js and .NET</text>
+<text class="role r2" x="450" y="178">Building AI agents and LLM / RAG features</text>
+<text class="role r3" x="450" y="178">From user story to production</text>
+</svg>
